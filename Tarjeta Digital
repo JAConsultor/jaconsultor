@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>JA Consultor | Protección en Vida para tu Futuro</title>
+
+  <!-- Open Graph para WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JA Consultor | Protección en Vida para tu Futuro" />
+  <meta property="og:description" content="Consultoría patrimonial personalizada en seguros de vida, retiro y gastos médicos mayores. Agenda tu asesoría gratuita." />
+  <meta property="og:url" content="https://jaconsultor.netlify.app/" />
+  <meta property="og:image" content="https://jaconsultor.netlify.app/preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Fallback -->
+  <meta name="description" content="JA Consultor – Protección en Vida para tu Futuro. Planeación financiera con enfoque humano." />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0C2340;
+      color: #ffffff;
+      text-align: center;
+    }
+    .card {
+      max-width: 420px;
+      margin: 40px auto;
+      background: #ffffff;
+      color: #0C2340;
+      border-radius: 16px;
+      padding: 24px;
+    }
+    img.profile {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 16px;
+    }
+    a.button {
+      display: block;
+      margin: 12px 0;
+      padding: 14px;
+      background: #2C5D8A;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <img
+      class="profile"
+      src="https://URL_PUBLICA_DE_TU_FOTO.jpg"
+      alt="José Ángel Sánchez – Consultor Patrimonial"
+    />
+
+    <h1>José Ángel Sánchez</h1>
+    <p>Consultor Patrimonial Certificado</p>
+    <p><strong>JA Consultor</strong><br>Protección en Vida para tu Futuro</p>
+
+    <a class="button" href="https://calendly.com/jasanchez-smnyl/citas" target="_blank">
+      📅 Agenda tu asesoría gratuita
+    </a>
+
+    <a class="button" href="https://wa.me/522225011492" target="_blank">
+      💬 Escríbeme por WhatsApp
+    </a>
+
+    <a class="button" href="https://www.instagram.com/jaconsultor.mx" target="_blank">
+      📲 Instagram
+    </a>
+  </div>
+</body>
+</html>
